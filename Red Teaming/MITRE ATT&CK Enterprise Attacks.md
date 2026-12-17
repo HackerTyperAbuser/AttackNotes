@@ -67,7 +67,7 @@ Adversaries may modify access tokens to operate under a different user or system
 
 | Sub-Technique                                               | Name                       | Notes                 |
 | ----------------------------------------------------------- | -------------------------- | --------------------- |
-| [T1134.001](https://attack.mitre.org/techniques/T1134/001/) | Token Impersonation/Theft  | [Access Privileges](../Post%20Exploitation/Windows/Access%20Privileges.md) |
+| [T1134.001](https://attack.mitre.org/techniques/T1134/001/) | Token Impersonation/Theft  | [Access Privileges](Access%20Privileges.md) |
 | [T1134.002](https://attack.mitre.org/techniques/T1134/002/) | Create Process with Token  | [RunAs](../Post%20Exploitation/Windows/Privilege%20Escalation/RunAs.md)             |
 | [T1134.003](https://attack.mitre.org/techniques/T1134/003/) | Make and Impersonate Token | N/A                   |
 | [T1134.004](https://attack.mitre.org/techniques/T1134/004/) | Parent PID Spoofing        | N/A                   |

@@ -15,7 +15,6 @@ Get-ADDomain
 # Automated
 ## Bloodhound
 ```bash
-sudo neo4j console
 bloodhound
 ```
 Bloodhound ingestor
