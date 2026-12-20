@@ -14,10 +14,26 @@
 | Realm        | AD and non-windows Kerberos realm (Linux)               | Either                                                  | One-way or two-way |                  |
 # SID History 
 **sidHistory** is a mechanism use for migration where when an account in Domain B is migrated to Domain A, a new account in A is created carrying the sidHistory of Domain B so that the new account can access resources in Domain B.
+# Enumeration
+(PowerView) Finding domain Trusts
+```powershell
+Get-DomainTrust 
+```
+(ActiveDirectory Module) Finding domain Trusts
+```powershell
+Import-Module activedirectory
+Get-ADTrust -Filter *
+```
+(Built-in) Finding domain Trusts
+```powershell
+nltest /domain_trusts /all_trusts
+
+netdom query /domain:<DOMAIN> trust
+```
 # Child - Parent / ExtraSids Attacks
 - Golden Ticket (Domain Admin on child)
 - SID of parent domain
-
+## Windows
 ## Linux
 Automatic script
 ```bash
